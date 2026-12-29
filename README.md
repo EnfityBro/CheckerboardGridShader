@@ -12,15 +12,15 @@ A Unity shader that renders a checkerboard-style grid of alternating cells. Grea
 
 ## Installation
 
-### Via UPM (Package Manager) from Git URL
+### Via UPM from Git URL
 
-1. Open Unity and go to **Window -> Package Manager**.
-2. Click **+** in the top-left corner and choose **Install package from git URL...**.
+1. Open Unity and go to `Window -> Package Manager`.
+2. Click `+` in the top-left corner and choose `Install package from git URL...`.
 3. Paste the following URL:
 ```
 https://github.com/EnfityBro/CheckerboardGridShader.git?path=Package
 ```
-4. Click **Install**. The package will be installed and appear in the list.
+4. Click `Install`. The package will be installed and appear in the list.
 
 
 ## Usage
@@ -34,6 +34,12 @@ https://github.com/EnfityBro/CheckerboardGridShader.git?path=Package
 ## Examples
 
 You can download the ready-to-use grid texture and material from the [`Examples`](https://github.com/EnfityBro/CheckerboardGridShader/tree/main/Examples) folder. Make shure the package is installed.
+
+
+## Compatibility
+
+- Render pipeline: `URP`.
+- Unity version: `2022.2` or newer.
 
 
 ## Contact me
